@@ -1,31 +1,31 @@
 # AbuseIPDB 黑名单聚合结果汇总
-生成时间: Wed Dec  2 13:19:03 UTC 2026
+生成时间: Thu Dec  3 17:35:34 UTC 2026
 
 ## 各阶段文件说明
 
 | 文件名 | 描述 | IP数量 |
 |--------|------|--------|
-| 1_initial_aggregated_ips.txt | 1.0.164.165 | 9457 |
-| 2_standard_merged_ips.txt | 标准CIDR合并 - 仅合并相邻网络 | 9457 |
-| 3_conservative_merged_ips.txt | 保守合并 - 将网络扩展到/24 | 6526 |
-| 4_moderate_merged_ips.txt | 中等合并 - 将网络扩展到/20 | 5250 |
-| 5_aggressive_merged_ips.txt | 激进合并 - 将网络扩展到/16 | 3699 |
-| 6_limited_conservative_ips.txt | 保守合并 - 将网络扩展到/24 | 6526 |
-| 7_limited_moderate_ips.txt | 中等合并 - 将网络扩展到/20 | 5250 |
-| 8_limited_aggressive_ips.txt | 激进合并 - 将网络扩展到/16 | 3699 |
+| 1_initial_aggregated_ips.txt | 1.0.164.165 | 9405 |
+| 2_standard_merged_ips.txt | 标准CIDR合并 - 仅合并相邻网络 | 9405 |
+| 3_conservative_merged_ips.txt | 保守合并 - 将网络扩展到/24 | 6436 |
+| 4_moderate_merged_ips.txt | 中等合并 - 将网络扩展到/20 | 5166 |
+| 5_aggressive_merged_ips.txt | 激进合并 - 将网络扩展到/16 | 3647 |
+| 6_limited_conservative_ips.txt | 保守合并 - 将网络扩展到/24 | 6436 |
+| 7_limited_moderate_ips.txt | 中等合并 - 将网络扩展到/20 | 5166 |
+| 8_limited_aggressive_ips.txt | 激进合并 - 将网络扩展到/16 | 3647 |
 
 ## RouterOS脚本文件
 
 | 脚本文件 | 对应IP列表 | IP数量 |
 |----------|------------|--------|
-| routeros_1_initial_aggregated_ips.rsc | 1_initial_aggregated_ips.txt | 9457 |
-| routeros_2_standard_merged_ips.rsc | 2_standard_merged_ips.txt | 9457 |
-| routeros_3_conservative_merged_ips.rsc | 3_conservative_merged_ips.txt | 6526 |
-| routeros_4_moderate_merged_ips.rsc | 4_moderate_merged_ips.txt | 5250 |
-| routeros_5_aggressive_merged_ips.rsc | 5_aggressive_merged_ips.txt | 3699 |
-| routeros_6_limited_conservative_ips.rsc | 6_limited_conservative_ips.txt | 6526 |
-| routeros_7_limited_moderate_ips.rsc | 7_limited_moderate_ips.txt | 5250 |
-| routeros_8_limited_aggressive_ips.rsc | 8_limited_aggressive_ips.txt | 3699 |
+| routeros_1_initial_aggregated_ips.rsc | 1_initial_aggregated_ips.txt | 9405 |
+| routeros_2_standard_merged_ips.rsc | 2_standard_merged_ips.txt | 9405 |
+| routeros_3_conservative_merged_ips.rsc | 3_conservative_merged_ips.txt | 6436 |
+| routeros_4_moderate_merged_ips.rsc | 4_moderate_merged_ips.txt | 5166 |
+| routeros_5_aggressive_merged_ips.rsc | 5_aggressive_merged_ips.txt | 3647 |
+| routeros_6_limited_conservative_ips.rsc | 6_limited_conservative_ips.txt | 6436 |
+| routeros_7_limited_moderate_ips.rsc | 7_limited_moderate_ips.txt | 5166 |
+| routeros_8_limited_aggressive_ips.rsc | 8_limited_aggressive_ips.txt | 3647 |
 
 ## 使用建议
 
